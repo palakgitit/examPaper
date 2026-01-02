@@ -17,7 +17,7 @@ Project Requirements :
 
 1. HTML Structure (5 points) :
 
-​- Create an HTML file with the necessary structure for the product page.
+​- Create an HTML file with the necessary structure for the product page. [done]
 
 ​- Include an input form to add new products and a dynamic list to display existing products. - make input field title, price, image, category
 
@@ -25,7 +25,7 @@ Project Requirements :
 
 ​2. Adding Products (5 points) :
 
-​- Implement a function (`addProduct`) to collect information from users when adding a new ​product.
+​- Implement a function (`addProduct`) to collect information from users when adding a new ​product. [done]
 
 ​- Validate that both product name and price are provided before adding a product. - Format the product data and add it to the product list dynamically.
 
@@ -33,13 +33,13 @@ Project Requirements :
 
 3. Displaying Products (5 points) :
 
-​- Create a function (`addProductToList`) to display products on the page dynamically. - Display each product with its name price, image category
+​- Create a function (`addProductToList`) to display products on the page dynamically. - Display each product with its name price, image category [done]
 
 
 
 ​4. Local Storage (10 points) :
 
-​- Utilize local storage to persist product data even when the page is refreshed.
+​- Utilize local storage to persist product data even when the page is refreshed. [done]
 
 ​- Implement functions to load product data from local storage on page load and save data when products are added or modified.
 
@@ -47,25 +47,23 @@ Project Requirements :
 
 ​5. Editing Products (5 points) :
 
-​- Develop a function (`editProduct`) to allow users to edit existing products. - Identify a unique identifier for each product to ensure accurate editing.
+​- Develop a function (`editProduct`) to allow users to edit existing products. - Identify a unique identifier for each product to ensure accurate editing. [ Not done]
 
 
 
 ​6. Deleting Products (5 points) :
 
-​- Implement a function (`deleteProduct`) to allow users to remove products from the list. - Update the page dynamically when a product is deleted.
+​- Implement a function (`deleteProduct`) to allow users to remove products from the list. - Update the page dynamically when a product is deleted.  [done]
 
 
 
 7. Sorting searching and filtering (10 points) :
 
-​- Add sorting feature by price with low to high and high to low
+​- Add sorting feature by price with low to high and high to low  [done]
 
-​- Add searching feature by title
+​- Add searching feature by title   [not done]
 
-​- Add filter feature by category -
-
-
+​- Add filter feature by category - [done]
 
 8. User Interaction (5 points) :
 

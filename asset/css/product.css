@@ -1,3 +1,18 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+}
+.bg-green{
+
+    background-color: #95a796;
+    
+}
+
+.card{
+
+    min-height: 400px !important;
+}
+
 .imgLogo{
 
     width: 50px;
@@ -97,4 +112,38 @@ section {
     height: 620px;
 }
 
+.productDisplay button , .sortedDisplay .card button  {
 
+    width: 100px;
+    background-color: darkblue;
+    color: white;
+    border: 2px solid transparent;
+    transition: all 0.1s ease;
+}
+
+
+.productDisplay button:hover , .sortedDisplay .card button:hover {
+
+    width: 100px;
+    background-color: white ;
+    color: darkblue;
+    border: 2px solid darkblue;
+    transition: all 0.3s ease;
+}
+
+.sortingOption button {
+    
+    width: 180px;
+    padding: 5px;
+    margin-right: 5px;
+    color: darkblue;
+    border: 2px solid transparent;
+    background-color: #ccdce9;
+    transition: all 0.3s ease;
+}
+
+.sortingOption button:hover {
+    border: 2px solid darkblue;
+    background-color: white;
+    cursor: pointer;
+}
