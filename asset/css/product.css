@@ -1,0 +1,100 @@
+.imgLogo{
+
+    width: 50px;
+    border-radius: 20px;
+    margin-right: 10px;
+
+}
+
+.logo{
+
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+.fromImg{
+
+    width: 100%;
+}
+
+.forminput {
+
+   padding-top: 70px;
+
+}
+
+.forminputCard {
+    margin: 0 auto !important;
+    overflow: hidden;
+    border-radius: 30px;
+    background-color: white;
+}
+
+.fromImg {
+
+    padding: 0px !important;
+
+}
+
+.fromImg img {
+
+    border-radius: 20px;
+    width: 100%;
+}
+
+.FormItem {
+    padding-left: 20px !important;
+    padding-top: 30px;
+}
+
+
+form {
+    font-size: 20px;
+}
+
+.form-item{
+
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+.FormItem h2{
+
+    margin-bottom: 40px !important;
+   
+}
+.form-item input{
+
+    margin-top: 10px;
+    width: auto;
+    display: block;
+    padding: 2px;
+    outline: none;
+}
+
+.forminputCard {
+    
+    overflow: hidden;
+    border: 2px solid #7C927D ;
+}
+
+.form-item button{
+
+    width: 140px;
+    height: 40px;
+    background-color: #7C927D;
+    color: white;
+    border: 2px transparent solid;
+    transition: all 0.2s ease;
+}
+.form-item button:hover {
+    border: 2px #7C927D solid;
+    background-color: white;
+    color: #7C927D;
+}
+
+section {
+    height: 620px;
+}
+
+
